@@ -1,0 +1,33 @@
+{
+ "n": 4874,
+ "name": "Textile Printing Curator",
+ "function": "textile printing curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#80ffdb",
+ "layout": "rail",
+ "port": 48740,
+ "defaults": [
+  38.0,
+  9.5,
+  2.0,
+  10.0
+ ],
+ "result": [
+  28.5,
+  2.85,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (printed fabric projects)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"28\" y=\"24\" width=\"64\" height=\"64\" rx=\"8\" fill=\"none\" stroke=\"#80ffdb\" stroke-width=\"6\"/><circle cx=\"48\" cy=\"44\" r=\"8\" fill=\"#80ffdb\"/><circle cx=\"74\" cy=\"66\" r=\"10\" fill=\"none\" stroke=\"#80ffdb\" stroke-width=\"5\"/><path d=\"M36 78 q10 -14 24 -6\" fill=\"none\" stroke=\"#80ffdb\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
